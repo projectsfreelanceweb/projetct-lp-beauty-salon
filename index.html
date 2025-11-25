@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beleza Pura - Salão de Beleza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Beleza Pura</div>
+                
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#servicos">Serviços</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#depoimentos">Depoimentos</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="https://wa.me/5511999999999" class="whatsapp-link" target="_blank">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                        </svg>
+                        (11) 99999-9999
+                    </a>
+                    <a href="#agendamento" class="btn btn-primary">Agende Agora</a>
+                </div>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <img src="https://images.unsplash.com/photo-1626383137804-ff908d2753a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDF8fHx8MTc2NDEwNDc1NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Salão de Beleza">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Transforme seu Visual com os Melhores Profissionais</h1>
+                <p class="hero-subtitle">Beleza, elegância e autoestima em um só lugar. Venha viver uma experiência única!</p>
+                <a href="#agendamento" class="btn btn-hero">Agendar Horário</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nossos Serviços</h2>
+                <p>Oferecemos uma ampla gama de serviços para realçar sua beleza natural</p>
+            </div>
+
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="https://images.unsplash.com/photo-1659036354224-48dd0a9a6b86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoYWlyJTIwc3R5bGluZyUyMHNhbG9ufGVufDF8fHx8MTc2Mzk5ODMxMHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Corte de Cabelo">
+                    </div>
+                    <div class="servico-content">
+                        <h3>Corte & Estilo</h3>
+                        <p>Cortes modernos e personalizados para todos os estilos, com acabamento impecável.</p>
+                        <span class="servico-preco">A partir de R$ 80</span>
+                        <div class="servico-depoimento">
+                            <p>"Corte perfeito! Amei o resultado!" - <strong>Ana Silva</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="https://images.unsplash.com/photo-1712213396688-c6f2d536671f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoYWlyJTIwY29sb3JpbmclMjBzYWxvbnxlbnwxfHx8fDE3NjQwNTkzNTh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Coloração">
+                    </div>
+                    <div class="servico-content">
+                        <h3>Coloração</h3>
+                        <p>Técnicas avançadas de coloração, luzes e mechas para renovar seu visual.</p>
+                        <span class="servico-preco">A partir de R$ 150</span>
+                        <div class="servico-depoimento">
+                            <p>"A cor ficou exatamente como eu queria!" - <strong>Juliana Costa</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="https://images.unsplash.com/photo-1613457492120-4fcfbb7c3a5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYW5pY3VyZSUyMG5haWxzJTIwc2Fsb258ZW58MXx8fHwxNzY0MDQyMDAzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Manicure e Pedicure">
+                    </div>
+                    <div class="servico-content">
+                        <h3>Manicure & Pedicure</h3>
+                        <p>Unhas perfeitas com técnicas de esmaltação em gel, fibra de vidro e nail art.</p>
+                        <span class="servico-preco">A partir de R$ 50</span>
+                        <div class="servico-depoimento">
+                            <p>"Minhas unhas nunca ficaram tão bonitas!" - <strong>Carla Mendes</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="https://images.unsplash.com/photo-1718972771654-47be8f36e0fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYWtldXAlMjBiZWF1dHl8ZW58MXx8fHwxNzY0MDI1MDg3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Maquiagem">
+                    </div>
+                    <div class="servico-content">
+                        <h3>Maquiagem</h3>
+                        <p>Maquiagens para todos os momentos: casamento, festas, eventos e dia a dia.</p>
+                        <span class="servico-preco">A partir de R$ 120</span>
+                        <div class="servico-depoimento">
+                            <p>"Fiquei deslumbrante no meu casamento!" - <strong>Paula Rodrigues</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="https://images.unsplash.com/photo-1663181766879-431c2f4c2ca5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcGElMjB0cmVhdG1lbnQlMjByZWxheGluZ3xlbnwxfHx8fDE3NjQxMDk3Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Tratamentos">
+                    </div>
+                    <div class="servico-content">
+                        <h3>Tratamentos Capilares</h3>
+                        <p>Hidratação profunda, reconstrução capilar e tratamentos para todos os tipos de cabelo.</p>
+                        <span class="servico-preco">A partir de R$ 90</span>
+                        <div class="servico-depoimento">
+                            <p>"Meu cabelo voltou a ter vida!" - <strong>Fernanda Lima</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="https://images.unsplash.com/photo-1626383137804-ff908d2753a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDF8fHx8MTc2NDEwNDc1NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Spa Day">
+                    </div>
+                    <div class="servico-content">
+                        <h3>Day Spa</h3>
+                        <p>Um dia completo de relaxamento e cuidados para você renovar corpo e mente.</p>
+                        <span class="servico-preco">A partir de R$ 350</span>
+                        <div class="servico-depoimento">
+                            <p>"Experiência maravilhosa e relaxante!" - <strong>Beatriz Santos</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promoções -->
+    <section class="promocoes">
+        <div class="container">
+            <div class="promocoes-content">
+                <div class="promocao-badge">Oferta Especial</div>
+                <h2>Primeira Visita com 20% de Desconto</h2>
+                <p>Válido para todos os serviços! Aproveite essa oportunidade única.</p>
+                <div class="countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="days">00</span>
+                        <span class="countdown-label">Dias</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="hours">00</span>
+                        <span class="countdown-label">Horas</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="minutes">00</span>
+                        <span class="countdown-label">Min</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="seconds">00</span>
+                        <span class="countdown-label">Seg</span>
+                    </div>
+                </div>
+                <p class="urgencia">⚠️ Últimas vagas disponíveis para esta semana!</p>
+                <a href="#agendamento" class="btn btn-promocao">Quero Aproveitar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="depoimentos" id="depoimentos">
+        <div class="container">
+            <div class="section-header">
+                <h2>O Que Nossas Clientes Dizem</h2>
+                <p>Confira a experiência de quem já nos visitou</p>
+            </div>
+
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="depoimento-rating">
+                        ★★★★★
+                    </div>
+                    <p class="depoimento-texto">"Atendimento excepcional! As profissionais são super atenciosas e o resultado ficou perfeito. Já indiquei para todas as minhas amigas!"</p>
+                    <div class="depoimento-autor">
+                        <div class="autor-info">
+                            <h4>Mariana Oliveira</h4>
+                            <span>Cliente há 2 anos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="depoimento-rating">
+                        ★★★★★
+                    </div>
+                    <p class="depoimento-texto">"Simplesmente apaixonada pelo Beleza Pura! O ambiente é acolhedor, os produtos são de alta qualidade e sempre saio de lá me sentindo renovada."</p>
+                    <div class="depoimento-autor">
+                        <div class="autor-info">
+                            <h4>Luciana Ferreira</h4>
+                            <span>Cliente há 1 ano</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="depoimento-rating">
+                        ★★★★★
+                    </div>
+                    <p class="depoimento-texto">"Melhor salão da região! Profissionais qualificados, ambiente limpo e organizado. Sempre consigo horário e o preço é justo pela qualidade oferecida."</p>
+                    <div class="depoimento-autor">
+                        <div class="autor-info">
+                            <h4>Renata Almeida</h4>
+                            <span>Cliente há 3 anos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="avaliacao-geral">
+                <div class="avaliacao-nota">
+                    <span class="nota-numero">4.9</span>
+                    <div class="nota-estrelas">★★★★★</div>
+                    <span class="nota-total">Baseado em 250+ avaliações</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h2>Sobre o Beleza Pura</h2>
+                    <p>Há mais de 10 anos no mercado, o Beleza Pura se consolidou como referência em serviços de beleza e estética. Nossa missão é proporcionar uma experiência única de cuidado e transformação, sempre com profissionais altamente qualificados e produtos de primeira linha.</p>
+                    <p>Acreditamos que beleza e autoestima caminham juntas. Por isso, cada atendimento é personalizado para realçar o que você tem de melhor, respeitando sua individualidade e estilo.</p>
+                    
+                    <div class="sobre-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Anos de Experiência</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">5000+</span>
+                            <span class="stat-label">Clientes Satisfeitas</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">15</span>
+                            <span class="stat-label">Profissionais</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sobre-image">
+                    <img src="https://images.unsplash.com/photo-1626383137804-ff908d2753a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzYWxvbiUyMGludGVyaW9yfGVufDF8fHx8MTc2NDEwNDc1NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Sobre o Salão">
+                </div>
+            </div>
+
+            <div class="equipe">
+                <h3>Nossa Equipe</h3>
+                <div class="equipe-grid">
+                    <div class="equipe-card">
+                        <div class="equipe-icon">👩‍🦰</div>
+                        <h4>Isabela Martins</h4>
+                        <span>Cabeleireira Especialista</span>
+                        <p>Especialista em colorimetria e técnicas avançadas de corte com 12 anos de experiência.</p>
+                    </div>
+                    <div class="equipe-card">
+                        <div class="equipe-icon">👩‍🦱</div>
+                        <h4>Camila Souza</h4>
+                        <span>Maquiadora Profissional</span>
+                        <p>Formada em maquiagem artística e especialista em makes para noivas e eventos.</p>
+                    </div>
+                    <div class="equipe-card">
+                        <div class="equipe-icon">👩‍🦳</div>
+                        <h4>Patricia Rocha</h4>
+                        <span>Nail Designer</span>
+                        <p>Expert em nail art e técnicas de alongamento, sempre atualizada com as últimas tendências.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final / Agendamento -->
+    <section class="cta-final" id="agendamento">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Pronta para Se Transformar?</h2>
+                <p>Agende seu horário agora e venha viver uma experiência única de beleza e bem-estar!</p>
+                
+                <div class="contato-opcoes">
+                    <a href="https://wa.me/5511999999999?text=Olá! Gostaria de agendar um horário." class="btn btn-whatsapp" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                        </svg>
+                        Agendar via WhatsApp
+                    </a>
+                    <a href="tel:+5511999999999" class="btn btn-telefone">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        (11) 99999-9999
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contato">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Beleza Pura</h3>
+                    <p>Transformando beleza em autoestima desde 2014.</p>
+                    <div class="redes-sociais">
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="https://pinterest.com" target="_blank" aria-label="Pinterest">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Horário de Funcionamento</h4>
+                    <ul>
+                        <li>Segunda a Sexta: 9h - 20h</li>
+                        <li>Sábado: 9h - 18h</li>
+                        <li>Domingo: Fechado</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>📍 Rua da Beleza, 123 - São Paulo/SP</li>
+                        <li>📞 (11) 99999-9999</li>
+                        <li>✉️ contato@belezapura.com.br</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#servicos">Nossos Serviços</a></li>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#depoimentos">Depoimentos</a></li>
+                        <li><a href="#politica">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.096681146384!2d-46.65441368502205!3d-23.561684384682308!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1234567890" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Beleza Pura - Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão de Voltar ao Topo -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="main.js"></script>
+</body>
+</html>
